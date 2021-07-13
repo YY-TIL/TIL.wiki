@@ -28,3 +28,13 @@
 
 </div>
 </details>
+
+<details>
+<summary>3주차</summary>
+<div markdown="1">       
+
+- [07/12](7_12)
+- [07/13](7_13)
+
+</div>
+</details>
